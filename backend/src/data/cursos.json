@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Introdução ao JavaScript",
+    "descripcion": "Curso básico para aprender JavaScript desde cero",
+    "proxima_fecha": "2026-04-10"
+  },
+  {
+    "id": 2,
+    "nombre": "Desenvolvimento Web com Vue",
+    "descripcion": "Aprender a construir interfaces modernas com Vue",
+    "proxima_fecha": "2026-04-20"
+  },
+  {
+    "id": 3,
+    "nombre": "Backend com Node.js",
+    "descripcion": "Criar APIs REST usando Node.js e Express",
+    "proxima_fecha": "2026-05-05"
+  }
+]
