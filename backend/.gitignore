@@ -1,0 +1,5 @@
+# Arquivos de configuração do Node
+node_modules/
+.env
+dist/
+.DS_Store
